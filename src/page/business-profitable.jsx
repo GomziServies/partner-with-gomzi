@@ -167,7 +167,7 @@ const BusniessProfitable = () => {
                 <div className="d-none" ref={whatsappRef}>
                     <WhatsappHeaderApp
                         message="Hello, looking forward to partnering with you."
-                        number="6354051487"
+                        number="8866842520"
                         options={{ pageRef: true }}
                     />
                 </div>
